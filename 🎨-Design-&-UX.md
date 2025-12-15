@@ -45,3 +45,5 @@ Critérios:
 -   Navegação fixa ou flutuante
 -   Hierarquia visual clara
 -   Uso de cards para organização de conteúdo
+-   CSS Grid para estrutura principal
+-   Flexbox para organização interna dos componentes.
