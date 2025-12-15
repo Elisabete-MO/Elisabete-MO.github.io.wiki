@@ -20,5 +20,16 @@
 ### Longo Prazo
 
 -   Versão multilíngue
+-   Persistência via API
+-   Autenticação
 -   Acessibilidade avançada
 -   Integração com back-end
+
+---
+
+## ⚠️ Limitações Conhecidas
+
+- Projeto sem back-end
+- Conteúdo estático
+- Foco educacional e demonstrativo
+- Sem persistência de dados
