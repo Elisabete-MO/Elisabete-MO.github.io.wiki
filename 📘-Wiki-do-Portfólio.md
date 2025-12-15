@@ -1,6 +1,0 @@
-- 🏠 **Home**
-- 🎨 **Design & UX**
-- 🧩 **Funcionalidades**
-- 🛠️ **Tecnologias**
-- 🗂️ **Estrutura do Projeto**
-- 🚀 **Roadmap**
