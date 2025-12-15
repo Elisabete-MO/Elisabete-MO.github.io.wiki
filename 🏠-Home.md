@@ -33,3 +33,11 @@ O objetivo principal é demonstrar competências em **front-end**, organização
 -   [🌐 Portfólio Online](https://elisabete-mo.github.io/)
 -   [📂 Repositório GitHub](https://github.com/Elisabete-MO/Elisabete-MO.github.io)
 -   [🎨 Figma](https://www.figma.com/design/lYnkHA0oANXmqygwT0TdHg/Portf%C3%B3lio?node-id=100-2&m=dev&t=6okyWtwDTfVuL4iR-1)
+
+----------
+
+## 📌 Considerações Finais
+
+Este projeto foi desenvolvido com foco em **aprendizado, prática e organização**, priorizando clareza de código, documentação e identidade visual.
+
+A Wiki serve como complemento ao código, explicando decisões, estrutura e evolução do projeto.
