@@ -19,12 +19,12 @@ O objetivo principal é demonstrar competências em **front-end**, organização
 
 ### Escopo
 
--✔ Site em página única 
--✔ Navegação por scroll 
--✔ Interações com JavaScript 
--✔ Layout responsivo 
--❌ Back-end 
--❌ Frameworks JS
+* ✔ Site em página única 
+* ✔ Navegação por scroll 
+* ✔ Interações com JavaScript 
+* ✔ Layout responsivo 
+* ❌ Back-end 
+* ❌ Frameworks JS
 
 ----------
 
